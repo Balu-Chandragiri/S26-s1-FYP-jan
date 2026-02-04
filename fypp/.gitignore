@@ -1,0 +1,22 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ML Models (too large for git)
+*.pkl
+*.h5
+face_model.pkl
+
+# Data files
+*.xlsx
+*.csv
+attendance_records.json
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# Logs
+*.log
